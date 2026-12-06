@@ -1,0 +1,7 @@
+check;status
+Console without errors;требуется проверка
+Stable keys;выполнено по коду
+No prop mutation;выполнено по коду
+Build passes;статическая сборка выполнена
+Error state exists;выполнено по коду
+Tests pass;выполнено

@@ -1,0 +1,52 @@
+
+> test
+> node --test tests.cjs
+
+TAP version 13
+# Subtest: missing title
+ok 1 - missing title
+  ---
+  duration_ms: 0.902217
+  type: 'test'
+  ...
+# Subtest: search and status
+ok 2 - search and status
+  ---
+  duration_ms: 0.722327
+  type: 'test'
+  ...
+# Subtest: empty
+ok 3 - empty
+  ---
+  duration_ms: 0.821732
+  type: 'test'
+  ...
+# Subtest: invalid input
+ok 4 - invalid input
+  ---
+  duration_ms: 0.303546
+  type: 'test'
+  ...
+# Subtest: immutable change
+ok 5 - immutable change
+  ---
+  duration_ms: 0.147162
+  type: 'test'
+  ...
+# Subtest: unique id
+ok 6 - unique id
+  ---
+  duration_ms: 0.161999
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 69.696969
+
+Browser: blocked by administrator.
